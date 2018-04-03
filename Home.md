@@ -10,4 +10,4 @@ Now you can learn [[how to use VisualSPHysics]].
 
 ## Tutorials
 
-Check out the [[Tutorials page]].
+Check out the [[tutorials]] page.
