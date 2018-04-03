@@ -6,7 +6,7 @@ You need to install [Blender](https://www.blender.org/download/) in your system 
 
 Once you have Blender, you can install VisualSPHysics. Check the [installation] page to know more.
 
-Now you can learn [how to use VisualSPHysics].
+Now you can learn [[how to use VisualSPHysics]].
 
 ## Tutorials
 
