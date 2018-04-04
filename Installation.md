@@ -1,20 +1,22 @@
-##Installation for GNU/Linux
+## Installation for GNU/Linux
 No binary packages are distributed for GNU/Linux, so you have to download the source code and compile it for your system.
 
-###Prerequisites
+### Prerequisites
 You have to install Blender, CMake, GCC, VTK and Python3 packages in your system.
 
-###Compilation steps
-`wget https://github.com/EPhysLab-UVigo/VisualSPHysics/archive/master.zip`
-`unzip master.zip`
-`cd VisualSPHysics-master`
-`mkdir build`
-`cd build`
-`cmake ..`
-`make`
-`zip -j VisualSPHysics.zip ../blendermodule/VisualSPHysics.py foamsimulator/diffuseparticles.so vtkimporter/vtkimporter.so`
+### Compilation steps
+```
+wget https://github.com/EPhysLab-UVigo/VisualSPHysics/archive/master.zip  
+unzip master.zip  
+cd VisualSPHysics-master  
+mkdir build  
+cd build  
+cmake ..  
+make  
+zip -j VisualSPHysics.zip ../blendermodule/VisualSPHysics.py foamsimulator/diffuseparticles.so vtkimporter/vtkimporter.so
+```
 
-#Installation steps
+# Installation steps
 To install the add-on in Blender you have to follow these steps:
 
 1. Open Blender and go to File → User Preferences → Add-ons.
