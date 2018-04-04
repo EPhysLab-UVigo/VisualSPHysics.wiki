@@ -1,4 +1,4 @@
-## Installation for GNU/Linux
+## Compilation for GNU/Linux
 No binary packages are distributed for GNU/Linux, so you have to download the source code and compile it for your system.
 
 ### Prerequisites
