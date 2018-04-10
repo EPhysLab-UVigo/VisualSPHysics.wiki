@@ -17,3 +17,12 @@ Check the object properties before accepting. These properties are located in th
 * **Motion Blur** enables the generation of the necessary data to enable _Motion Blur_ effect for objects of the simulation.
 
 You can change the properties of the object by selecting the object, pressing n key to show the properties panel and scrolling down to DualSPHysics Object Properties.
+
+## Foam simulation
+
+In order to run foam simulations, you will need a DualSPHysics simulation and its particle output data. For this you should use the [PartVTK tool](https://github.com/DualSPHysics/DualSPHysics/wiki/Postprocessing#visualization-of-particle-output-data).
+
+The foam simulation can be run from command line or directly from Blender.
+
+
+
