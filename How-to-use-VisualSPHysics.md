@@ -44,7 +44,7 @@ The parameters of the simulation are detailed below:
   * **Min Wave Crests Threshold**
   * **Max Wave Crests Threshold**
   * **Min Kinetic Energy Threshold**
-  * **Max Kinetic Power Threshold**
+  * **Max Kinetic Energy Threshold**
 * **Diffuse Material Volume Section**: this refers to the amount of foam that will be generated. By using the default thresholds, it is possible to achieve acceptable results by modifying just this two parameters.
   * **Diffuse Trapped Air Multiplier**
   * **Diffuse Wave Crests Multiplier**
