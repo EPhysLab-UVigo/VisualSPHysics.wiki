@@ -23,11 +23,8 @@ Remember to save your project frequently to avoid loosing your work if something
 15. `Output Prefix`: the name of the foam vtk files (optional).
 16. `XML`: here, select the XML file used for the fluid simulation `C:\path\to\DualSPHysics_v4.2\examples\main\11_Floating\CaseFloating_out\CaseFloating.xml`.
 17. Set `Ending step` to `250`.
-18. The default parameters will produce almost no foam particles in this case, so we will increase the `Trapped air multiplier` and `Wave crests multiplier` to `300.00`.
+18. The default parameters will produce almost no foam particles in this case, so we will increase the `Trapped air multiplier` and `Wave crests multiplier` to `300.00`. If this number is too low, no foam particles will be produced. But if it is too high, too much particles will be produced, so the simulation will be very slow and Blender could crash trying to load a huge amount of particles. So we have to play with this parameters, take a look to the system console to see number of particles produced e.g. `[Stage 10] Append new particles! Total diffuse particles: XXXX`.
 19. We will set `Enable custom domain limits` to avoid foam generation in the paddle zone. So we will set `Min X` to `2.00`.
 20. Now click on `Run Foam Simulation` button to start the simulation. The Blender window will freeze during the process (this should be improved!), but you can see the log of the simulation on the system console.
-
-
-
-
-
+21. If you don't like the results, remember to delete the blender foam object before running the simulation again!
+22. Now you have your DualSPHysics simulation with foam in Blender. Now you can add some nice shaders for each
