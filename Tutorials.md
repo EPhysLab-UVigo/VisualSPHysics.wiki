@@ -28,3 +28,4 @@ Remember to save your project frequently to avoid loosing your work if something
 20. Now click on `Run Foam Simulation` button to start the simulation. The Blender window will freeze during the process (this should be improved!), but you can see the log of the simulation on the system console.
 21. If you don't like the results, remember to delete the blender foam object before running the simulation again!
 22. Now you have your DualSPHysics simulation with foam in Blender. Now you can add some nice shaders for each object.
+23. The fluid simulation will look ugly because we employed a very low number of fluid particles. So once you have finished you can try a simulation with a lower `dp` like `0.1`.
