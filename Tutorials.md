@@ -23,8 +23,9 @@ Remember to save your project frequently to avoid loosing your work if something
 15. `Output Prefix`: the name of the foam vtk files (optional).
 16. `XML`: here, select the XML file used for the fluid simulation `C:\path\to\DualSPHysics_v4.2\examples\main\11_Floating\CaseFloating_out\CaseFloating.xml`.
 17. Set `Ending step` to `250`.
-18. The default parameters will produce almost no foam particles in this case, so we will increase the `Trapped air multiplier` and `Wave crests multiplier` to `250.00`.
-19. Now click on `Run Foam Simulation` button to start the simulation. The Blender window will freeze during the process (this should be improved!), but you can see the log of the simulation on the system console.
+18. The default parameters will produce almost no foam particles in this case, so we will increase the `Trapped air multiplier` and `Wave crests multiplier` to `300.00`.
+19. We will set `Enable custom domain limits` to avoid foam generation in the paddle zone. So we will set `Min X` to `2.00`.
+20. Now click on `Run Foam Simulation` button to start the simulation. The Blender window will freeze during the process (this should be improved!), but you can see the log of the simulation on the system console.
 
 
 
