@@ -27,4 +27,4 @@ Remember to save your project frequently to avoid loosing your work if something
 19. We will set `Enable custom domain limits` to avoid foam generation in the paddle zone. So we will set `Min X` to `2.00`.
 20. Now click on `Run Foam Simulation` button to start the simulation. The Blender window will freeze during the process (this should be improved!), but you can see the log of the simulation on the system console.
 21. If you don't like the results, remember to delete the blender foam object before running the simulation again!
-22. Now you have your DualSPHysics simulation with foam in Blender. Now you can add some nice shaders for each
+22. Now you have your DualSPHysics simulation with foam in Blender. Now you can add some nice shaders for each object.
