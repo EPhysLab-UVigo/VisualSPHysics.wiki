@@ -3,7 +3,7 @@ In order to install VisualSPHysics you have to first install latest version of [
 ## Installation for Microsoft Windows
 If you don't have it already, you need to install Visual Studio 2015 redistributable package. You can download it from [here](https://www.microsoft.com/en-us/download/details.aspx?id=48145). You may need to restart your system afterwards.
 
-Now download the latest precompiled version of VisualSPHyiscs for Windows from [here](https://github.com/EPhysLab-UVigo/VisualSPHysics/blob/master/bin/win64/VisualSPHysics.zip).
+Now download the latest precompiled version of VisualSPHyiscs for Windows from [here](https://github.com/EPhysLab-UVigo/VisualSPHysics/releases/download/v1.0/VisualSPHysics.zip).
 
 To install the add-on in Blender you have to follow [these steps](#installation-steps).
 
